@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Si usas este trabajo, por favor cítalo así:"
+title: "ML Anomaly Detection in Cloud Network Traffic: Comparative Evaluation with Bayesian Optimization, Statistical Validation and Robustness Analysis"
+authors:
+  - family-names: Gavino
+    given-names: María
+    affiliation: "Universidad Nacional de Ingeniería"
+  - family-names: Rau
+    given-names: Jefferson
+    affiliation: "Universidad Nacional de Ingeniería"
+journal: "ADCAIJ: Advances in Distributed Computing and Artificial Intelligence Journal"
+year: 2026
+license: MIT
